@@ -1,1 +1,2 @@
 # wordle
+# Wordle, el famoso juego de palabras de cinco letras, fue creado por el ingeniero Josh Wardle en 2021 como un regalo para su pareja, convirtiéndose en un fenómeno viral por su simplicidad, el límite de una partida diaria y la capacidad de compartir resultados. Fue comprado por The New York Times por más de un millón de dólares en 2022, manteniendo su éxito mundial. 
