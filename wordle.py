@@ -1,22 +1,26 @@
 print ('Bievenido al Juego de Wordle')
 
-clave = 'Fuerza'
+clave = 'fuerza'
 intentos = 6
 letra_verificadas = []
-cantidad_letras = 5
+cantidad_letras = 6
 
-ingresado = input('Ingrese palabra de 5 letras:')
+ingresado = input('Ingrese palabra de 6 letras:')
 
-#Recorrer palabra
-def verificador(ingresada, secreta)
+#Verificar palabra
+def verificador(ingresada, secreta):
     for letra in range(cantidad_letras):
-        palabras_iguales = ingresada[letra] == clave[letra] #TRUE
-        letra_existe = ingresada[letra] in clave
+        letras_iguales = ingresada[letra] == secreta[letra] #TRUE
+        letra_existe = ingresada[letra] in secreta
 
         #Si las letras son iguales
-        if palabras_iguales:
+        if letras_iguales:
             letra_verificadas.append(f'[{ingresada[letra]}]')
         elif letra_existe:
             letra_verificadas.append(f'({ingresada[letra]})')
         else:
+            letra_verificadas.append(ingresada[letra])        
     return  letra_verificadas
+
+resultado = verificador(ingresado, clave)
+print(resultado)
